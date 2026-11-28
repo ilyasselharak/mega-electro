@@ -29,7 +29,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
   "livraison-retours": {
     title: "Livraison & retours",
     metaTitle: "Livraison au Maroc, paiement et retours",
-    description: "Livraison dans toutes les villes du Maroc en 24 à 72 h, paiement en espèces à la livraison, retours sous 7 jours et garantie : nos conditions.",
+    description: "Livraison dans toutes les villes du Maroc en 24 à 72 h, paiement en espèces à la livraison, retours et remboursement sous 7 jours, garantie : nos conditions.",
     sections: [
       {
         heading: "Livraison",
@@ -48,7 +48,9 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         body: [
           "Vous disposez de 7 jours après réception pour nous retourner un produit : s'il est endommagé, s'il ne correspond pas à votre commande, ou si vous avez simplement changé d'avis.",
           "Le produit doit être retourné non utilisé, dans son emballage d'origine et complet (accessoires et notices compris). Les frais de retour sont à la charge du client.",
-          "Pour faire un retour, contactez notre service client par téléphone ou WhatsApp en indiquant votre numéro de commande. Une fois le produit reçu et vérifié, nous l'échangeons contre le même article ou un article équivalent. Les retours ne donnent pas lieu à un remboursement en argent.",
+          "Pour faire un retour, contactez notre service client par téléphone ou WhatsApp en indiquant votre numéro de commande.",
+          "Produit endommagé ou non conforme : une fois le produit reçu et vérifié, nous l'échangeons contre le même article ou un article équivalent.",
+          "Changement d'avis (droit de rétractation) : une fois le produit reçu et vérifié, nous vous remboursons le montant payé dans un délai maximum de 15 jours, selon le moyen convenu avec notre service client.",
         ],
       },
       {
@@ -129,7 +131,7 @@ export const STATIC_PAGES_AR: Record<keyof typeof STATIC_PAGES, StaticPage> = {
   "livraison-retours": {
     title: "التوصيل والإرجاع",
     metaTitle: "التوصيل في المغرب، الدفع والإرجاع",
-    description: "التوصيل لجميع مدن المغرب في 24 إلى 72 ساعة، الدفع نقداً عند الاستلام، الإرجاع خلال 7 أيام والضمان: تعرّفوا على شروطنا.",
+    description: "التوصيل لجميع مدن المغرب في 24 إلى 72 ساعة، الدفع نقداً عند الاستلام، الإرجاع واسترداد المبلغ خلال 7 أيام والضمان: تعرّفوا على شروطنا.",
     sections: [
       {
         heading: "التوصيل",
@@ -148,7 +150,9 @@ export const STATIC_PAGES_AR: Record<keyof typeof STATIC_PAGES, StaticPage> = {
         body: [
           "لديكم 7 أيام بعد الاستلام لإرجاع منتج: إذا كان متضرراً، أو غير مطابق لطلبكم، أو إذا غيّرتم رأيكم ببساطة.",
           "يجب إرجاع المنتج غير مستعمل، في علبته الأصلية وكاملاً (مع الملحقات ودليل الاستعمال). مصاريف الإرجاع على عاتق الزبون.",
-          "للقيام بالإرجاع، اتصلوا بخدمة العملاء عبر الهاتف أو واتساب مع ذكر رقم الطلب. بعد استلام المنتج والتحقق منه، نستبدله بنفس المنتج أو بمنتج مماثل. لا يترتب عن الإرجاع استرداد المبلغ نقداً.",
+          "للقيام بالإرجاع، اتصلوا بخدمة العملاء عبر الهاتف أو واتساب مع ذكر رقم الطلب.",
+          "منتج متضرر أو غير مطابق: بعد استلام المنتج والتحقق منه، نستبدله بنفس المنتج أو بمنتج مماثل.",
+          "تغيير الرأي (حق التراجع): بعد استلام المنتج والتحقق منه، نرد لكم المبلغ المدفوع في أجل أقصاه 15 يوماً، بالطريقة المتفق عليها مع خدمة العملاء.",
         ],
       },
       {
