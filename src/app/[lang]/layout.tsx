@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cairo, Inter } from "next/font/google";
 import { Providers } from "@/components/providers";
 import { VercelAnalytics } from "@/components/vercel-analytics";
+import { GoogleTagManager } from "@/components/google-tag-manager";
 import { I18nProvider } from "@/i18n/client";
 import { dirOf, LANG_TAG, LOCALES } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/server";
@@ -61,6 +62,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
           <Providers>{children}</Providers>
         </I18nProvider>
         <VercelAnalytics />
+        <GoogleTagManager />
       </body>
     </html>
   );
